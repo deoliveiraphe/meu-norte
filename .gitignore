@@ -24,3 +24,11 @@ dist-ssr
 *.sw?
 financeai-backend/venv/
 financeai-backend/.env
+
+# Segurança e sistema (padronização)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+Thumbs.db

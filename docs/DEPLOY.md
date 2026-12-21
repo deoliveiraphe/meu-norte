@@ -49,7 +49,7 @@ O repositório já contém um arquivo `render.yaml` na raiz do backend que descr
 
 1. Faça login no [Render](https://render.com/).
 2. No Dashboard, clique em **New** e selecione **Blueprint**.
-3. Conecte sua conta do GitHub e selecione o repositório (`deoliveiraphe/meu-norte` ou `finai-mente`).
+3. Conecte sua conta do GitHub e selecione o repositório (`deoliveiraphe/meu-norte`).
 4. Na tela de configuração das Variáveis de Ambiente, preencha as chaves:
    - `DATABASE_URL`: Cole a URL do Supabase com prefixo `postgresql+asyncpg://`.
    - `REDIS_URL`: Cole a URI de conexão segura do Upstash (`rediss://...`).

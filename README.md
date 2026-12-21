@@ -1,4 +1,4 @@
-# 🧠 FinAI Mente — Assistente Financeiro com IA
+# Meu Norte — Assistente Financeiro com IA
 
 > Plataforma de **gestão financeira pessoal** com assistente de inteligência artificial integrado, capaz de responder perguntas sobre suas finanças com base em seus próprios dados via RAG (Retrieval-Augmented Generation) local.
 
@@ -22,12 +22,6 @@
 ### Relatórios
 <img width="1913" height="986" alt="image" src="https://github.com/user-attachments/assets/f8309f06-0756-4256-8048-9fba6e0c86d4" />
 
-
-<!-- Exemplo de como adicionar prints:
-![Dashboard](docs/screenshots/dashboard.png)
-![Chat com IA](docs/screenshots/chat.png)
-![Lançamentos](docs/screenshots/lancamentos.png)
--->
 
 ---
 
@@ -93,8 +87,8 @@
 
 **1. Clone o repositório**
 ```bash
-git clone https://github.com/deoliveiraphe/finai-mente.git
-cd finai-mente
+git clone https://github.com/deoliveiraphe/meu-norte.git
+cd meu-norte
 ```
 
 **2. Configure as variáveis de ambiente**
@@ -128,7 +122,7 @@ O script automaticamente:
 ## 📁 Estrutura do Projeto
 
 ```
-finai-mente/
+meu-norte/
 ├── financeai-backend/       # API FastAPI
 │   ├── app/
 │   │   ├── api/             # Endpoints REST
@@ -147,6 +141,18 @@ finai-mente/
 
 ---
 
-## 📄 Licença
+---
 
-Distribuído sob a licença MIT. Consulte o arquivo `LICENSE` para mais informações.
+## Fluxo de Branches
+
+Este repositório adota o fluxo padrão com branches protegidas:
+
+- **`main`** — versão estável / produção (protegida contra push direto e force-push)
+- **`dev`** — branch de integração e desenvolvimento contínuo (protegida)
+- **`feat/*`**, **`fix/*`**, **`docs/*`**, **`chore/*`** — branches de trabalho criadas a partir de `dev` e integradas via Pull Request
+
+---
+
+## Licença
+
+Distribuído sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
